@@ -67,7 +67,7 @@
     "y-indexeddb": "^9.0.12"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.3.12",
+    "@biomejs/biome": "2.6.10",
     "@changesets/changelog-github": "^1.0.0",
     "@changesets/cli": "^3.0.1",
     "@hocuspocus/provider": "^3.4.4",
